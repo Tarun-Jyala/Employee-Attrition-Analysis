@@ -159,3 +159,53 @@ Note: The dataset CSV is not included in this repository. Download it separately
 BCA Student | Aspiring Data Analyst
 
 **GitHub:** https://github.com/Tarun-Jyala
+
+## Machine Learning – Employee Attrition Prediction
+
+This project also includes machine learning models to predict employee attrition using employee-related information.
+
+### Models Implemented
+- Logistic Regression
+- Random Forest Classifier
+
+### Model Performance Comparison
+
+| Evaluation Metric | Logistic Regression | Random Forest |
+|---|---:|---:|
+| Accuracy | 75.17% | 82.65% |
+| Precision | 0.35 | 0.45 |
+| Recall | 0.64 | 0.40 |
+| F1 Score | 0.45 | 0.43 |
+
+### Key Findings
+- Random Forest achieved higher overall accuracy.
+- Logistic Regression achieved higher recall for identifying employees who left.
+- Both models demonstrate different strengths when predicting employee attrition.
+
+### Feature Importance Analysis
+
+The Random Forest model identified these among its most important predictive features:
+
+1. Monthly Income
+2. Age
+3. Total Working Years
+4. Daily Rate
+5. Years at Company
+6. Monthly Rate
+7. Distance From Home
+8. Hourly Rate
+9. Number of Companies Worked
+10. Years With Current Manager
+
+### Interactive Prediction Dashboard
+
+The Streamlit dashboard includes:
+- HR analytics overview and employee statistics.
+- Department-wise attrition analysis.
+- Overtime vs attrition visualization.
+- Interactive employee information form.
+- Logistic Regression and Random Forest model selection.
+- Employee attrition prediction and estimated probability.
+- Feature importance visualization.
+
+**Note:** Model predictions are estimates, not certainties. Feature importance indicates predictive contribution, not causation.
