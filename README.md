@@ -86,6 +86,7 @@ The project includes visualizations covering:
 - Overtime and attrition.
 
 ## Interactive Dashboard
+![Employee Attrition Analysis Dashboard](visualizations/dashboard_preview.png)
 
 The project includes a Streamlit dashboard featuring:
 
