@@ -64,6 +64,18 @@ Employee Attrition Analysis/
 - **Job Satisfaction:** Analysis of job satisfaction and employee attrition.
 - **Years at Company:** Examination of employee tenure and attrition patterns.
 
+## Key Business Insights
+
+The analysis of 1,470 employee records revealed the following insights:
+
+- **Overall Attrition:** 16.12% of employees left the organization.
+- **Department Analysis:** Sales recorded the highest attrition rate at 20.63%, followed by Human Resources at 19.05%.
+- **Overtime Impact:** Employees working overtime had a 30.53% attrition rate, compared with 10.44% among employees not working overtime.
+- **Monthly Income:** Employees who left had an average monthly income of 4,787.09, compared with 6,832.74 among employees who stayed.
+- **Employee Tenure:** Employees who left had an average tenure of 5.13 years, compared with 7.37 years among employees who stayed.
+
+**Conclusion:** The analysis highlights overtime, department, monthly income, and employee tenure as factors associated with employee attrition in this dataset. These findings can help HR teams identify areas for further investigation and employee retention strategies.
+
 ## Visualizations
 
 The project includes visualizations covering:
